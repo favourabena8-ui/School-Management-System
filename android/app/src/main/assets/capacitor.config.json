@@ -1,0 +1,9 @@
+{
+	"appId": "gh.school.management.admin.v54",
+	"appName": "School Management System - Administrator",
+	"webDir": "www",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https"
+	}
+}
